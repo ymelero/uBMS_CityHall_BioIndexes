@@ -10,7 +10,7 @@
 library(data.table)
 
 INDEX_FILE <- "output/collated_index_uBMS.csv"
-FG_FILE    <- "data/cluster.csv"
+FG_FILE    <- "data/cluster_uBMS.csv"
 OUT_FILE   <- "output/collated_index_FG_uBMS.csv"
 
 ci <- fread(INDEX_FILE)
